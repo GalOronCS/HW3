@@ -9,19 +9,19 @@ public class A {
 	private B b;
 
 	public A(B b) {
-		this.b = b;
+		this.b = b ;
 	}
 
 	public static void printA(B b) {
-		/* complete */
+		B x = new B(b, "hi") ;
 	}
 
 	public void printA2() {
-		/* complete */ 
+		B.foo(b) ;
 	}
 
 	public static void printA3(A a) {
-		/* complete */
+		a.b.methodB(a.b) ;
 	}
 	
 }
